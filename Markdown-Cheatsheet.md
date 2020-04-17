@@ -8,6 +8,7 @@ Note that there is also a [Cheatsheet specific to Markdown Here](./Markdown-Here
 [Headers](#headers)
 [Emphasis](#emphasis)
 [Lists](#lists)
+[Task Lists](#task-lists)
 [Links](#links)
 [Images](#images)
 [Code and Syntax Highlighting](#code)
@@ -18,6 +19,7 @@ Note that there is also a [Cheatsheet specific to Markdown Here](./Markdown-Here
 [Line Breaks](#lines)
 [YouTube Videos](#videos)
 [Anchors](#anchors)
+[Escape MarkDown](#escape-markdown)
 
 <a name="headers"/>
 
@@ -119,6 +121,29 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 * Unordered list can use asterisks
 - Or minuses
 + Or pluses
+
+<a name="task-lists"/>
+
+## Task Lists
+
+To create a task list, preface list items with a regular space character followed by `[ ]`. To mark a task as complete, use `[x]`.
+
+`- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request`
+
+- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
+
+If a task list item description begins with a parenthesis, you'll need to
+escape it with `\`:
+
+`- [ ] \(Optional) Open a followup issue`
+
+For more information, see <a href=
+"https://help.github.com/en/github/managing-your-work-on-github/about-task-lists">
+About task lists.</a>
 
 <a name="links"/>
 
@@ -419,6 +444,28 @@ Referencing a bug by #bugID in your git commit links it to the slip. For example
 **NB:** ensure there are no spaces between the two fields `[...]NO_SPACE\(..)`
 
 * creating an anchor: `<a name="anchor_name"></a>`
+
+<a name="escape-markdown"
+
+## Escape Markdown
+
+If a string begins with a markdown element (e.g. \(, \[ or \\),
+you'll need to escape it with `\`:
+<code>My name is Jane Doe \( nee Smith \)</code>
+
+If you have a multi-line string with markdown characters, you can escape all
+the lines by enclosing them with ```` ```no-highlight```` and `` ` ``.
+
+<code>```` ```no-highlight
+This is multi-line string
+without no code Blocks
+```
+```` </code>
+
+To include a literal backtick character within a code span, you can use
+multiple backticks as the opening and closing delimiters:
+
+``` ``There is a literal backtick (`) here.``  ```
 
 ---
 
