@@ -5,6 +5,7 @@ Please add any tips and tricks that you come up with. For now it'll be a flat li
 ##### Table of Contents
 
 [Pasting from Clipboard (without tears)](#pasting)\
+[Using Header Anchor Links](#header-anchors)\
 [Using an email signature](#sigs)\
 [Footnotes](#footnotes)\
 [Using other TeX math formulae renderers](#tex)\
@@ -13,7 +14,6 @@ Please add any tips and tricks that you come up with. For now it'll be a flat li
 [Cool CSS stuff](#css)\
 [Creating more complex tables](#tables)\
 [Getting original Markdown from sent email](#post-send-md)\
-[Using Header Anchor Links](#header-anchors)
 
 <a name="pasting" href="#"></a>
 Pasting from Clipboard (without tears)
@@ -35,6 +35,15 @@ If text is pasted from the clipboard with formatting intact, it can negatively i
 - **Firefox**: There doesn't seem to be a menu item. Hotkey: ⇧⌘V (`Shift+Command+V`).
 - **Thunderbird, Postbox**: _Edit_ menu and context menu: "Paste Without Formatting". Hotkey: ⇧⌘V (`Shift+Command+V`).
 
+<a name="header-anchors"></a>
+Using Header Anchor Links
+======================
+
+* linking to an anchor: `[text_to_display](#anchor_name)`
+
+**NB:** ensure there are no spaces between the two fields `[...]NO_SPACE\(..)`
+
+* creating an anchor: `<a name="anchor_name"></a>`
 
 <a name="sigs" href="#"></a>
 Using email signatures
