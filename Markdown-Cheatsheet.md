@@ -454,8 +454,7 @@ you'll need to escape it with `\`:
 
 <code>My name is Jane Doe \( nee Smith \)</code>
 
-If you have a multi-line code block with markdown characters (eg ```no-highlight
-<a>\Link_example_in_code_block<\a>``` , you can prevent markdown by enclosing the code snippet with ```` ```no-highlight```` and ```` ``` ````.
+If you have a multi-line code block with markdown characters (eg ```<a>Link_example_in_code_block<\a>``` , you can prevent markdown by enclosing the code snippet with ```` ```no-highlight```` and ```` ``` ````.
 
 To include a literal backtick character within a code span, you can use
 multiple backticks as the opening and closing delimiters: ``` ``There is a literal backtick (`) here.``  ```
