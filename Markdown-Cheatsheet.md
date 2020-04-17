@@ -456,10 +456,11 @@ you'll need to escape it with `\`:
 If you have a multi-line string with markdown characters, you can escape all
 the lines by enclosing them with ```` ```no-highlight```` and `` ` ``.
 
-<code>```no-highlight
+<code>```` ```no-highlight ````
 This is multi-line string
 without any code blocks.
-``` </code>
+```` ``` ````
+</code>
 
 To include a literal backtick character within a code span, you can use
 multiple backticks as the opening and closing delimiters:
