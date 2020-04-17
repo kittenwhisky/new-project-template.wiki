@@ -1,4 +1,4 @@
-Copied from https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+Inspired by https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 This is intended as a quick reference and showcase. For more complete info, see [John Gruber's original spec](http://daringfireball.net/projects/markdown/) and the [Github-flavored Markdown info page](http://github.github.com/github-flavored-markdown/).
 
@@ -458,9 +458,7 @@ If you have a multi-line code block with markdown characters (eg \<a>\</\a>, you
 by enclosing the code snippet with ```` ```no-highlight```` and ```` ``` ````.
 
 To include a literal backtick character within a code span, you can use
-multiple backticks as the opening and closing delimiters:
-
-``` ``There is a literal backtick (`) here.``  ```
+multiple backticks as the opening and closing delimiters: ``` ``There is a literal backtick (`) here.``  ```
 
 ---
 
