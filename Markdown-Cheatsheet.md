@@ -414,10 +414,11 @@ Referencing a bug by #bugID in your git commit links it to the slip. For example
 
 ## Anchors
 
-linking to an anchor: \[text_to_display] \(#anchor_name)
-**NB:** ensure there are no spaces between the \[...]NO_SPACE\(..)
+* linking to an anchor: `[text_to_display](#anchor_name)`
 
-creating an anchor: \<a name="anchor_name"></a>
+**NB:** ensure there are no spaces between the two fields `[...]NO_SPACE\(..)`
+
+* creating an anchor: `<a name="anchor_name"></a>`
 
 ---
 
