@@ -1,3 +1,5 @@
+Copied from https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 This is intended as a quick reference and showcase. For more complete info, see [John Gruber's original spec](http://daringfireball.net/projects/markdown/) and the [Github-flavored Markdown info page](http://github.github.com/github-flavored-markdown/).
 
 Note that there is also a [Cheatsheet specific to Markdown Here](./Markdown-Here-Cheatsheet) if that's what you're looking for. You can also check out [more Markdown tools](./Other-Markdown-Tools).
@@ -15,6 +17,7 @@ Note that there is also a [Cheatsheet specific to Markdown Here](./Markdown-Here
 [Horizontal Rule](#hr)
 [Line Breaks](#lines)
 [YouTube Videos](#videos)
+[Anchors] (#anchors)
 
 <a name="headers"/>
 
@@ -406,6 +409,13 @@ Or, in pure Markdown, but losing the image sizing and border:
 ```
 
 Referencing a bug by #bugID in your git commit links it to the slip. For example #1.
+
+<a name="anchors"/>
+
+## Anchors
+
+linking to an anchor: \[text_link] \(#anchor_name)
+creating an anchor: <a name="anchor_name"></a>
 
 ---
 
