@@ -451,16 +451,20 @@ Referencing a bug by #bugID in your git commit links it to the slip. For example
 
 If a string begins with a markdown element (e.g. \(, \[ or \\),
 you'll need to escape it with `\`:
+
 <code>My name is Jane Doe \( nee Smith \)</code>
 
 If you have a multi-line string with markdown characters, you can escape all
 the lines by enclosing them with ```` ```no-highlight```` and `` ` ``.
 
-<code>```` ```no-highlight ````
+<pre>```` ```no-highlight ````
+
 This is multi-line string
+
 without any code blocks.
+
 ```` ``` ````
-</code>
+</pre>
 
 To include a literal backtick character within a code span, you can use
 multiple backticks as the opening and closing delimiters:
