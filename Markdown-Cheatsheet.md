@@ -17,7 +17,7 @@ Note that there is also a [Cheatsheet specific to Markdown Here](./Markdown-Here
 [Horizontal Rule](#hr)
 [Line Breaks](#lines)
 [YouTube Videos](#videos)
-[Anchors] (#anchors)
+[Anchors](#anchors)
 
 <a name="headers"/>
 
@@ -414,8 +414,10 @@ Referencing a bug by #bugID in your git commit links it to the slip. For example
 
 ## Anchors
 
-linking to an anchor: \[text_link] \(#anchor_name)
-creating an anchor: <a name="anchor_name"></a>
+linking to an anchor: \[text_to_display] \(#anchor_name)
+**NB:** ensure there are no spaces between the \[...]NO_SPACE\(..)
+
+creating an anchor: \<a name="anchor_name"></a>
 
 ---
 
