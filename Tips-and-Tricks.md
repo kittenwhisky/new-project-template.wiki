@@ -13,7 +13,7 @@ Please add any tips and tricks that you come up with. For now it'll be a flat li
 [Getting fancy with inline HTML](#inlinehtml)\
 [Cool CSS stuff](#css)\
 [Creating more complex tables](#tables)\
-[Getting original Markdown from sent email](#post-send-md)\
+[Getting original Markdown from sent email](#post-send-md)
 
 <a name="pasting" href="#"></a>
 Pasting from Clipboard (without tears)
@@ -250,10 +250,6 @@ There is an outstanding [feature request](https://github.com/adam-p/markdown-her
 4. The forward content will be replaced with the original Markdown.
 
 This has been tested in Gmail and Thunderbird. If the mail client quotes the forwarded content, then it won't work.
-
-
-<a name="header-anchors" href="#"></a>
-Using Header Anchor Links
 =========================
 
 [Stub. Someone (like me or Casey) should fill this in. Also, this section should probably not be at the bottom of the page -- it should probably be second or third.]
