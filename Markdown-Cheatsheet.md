@@ -5,20 +5,20 @@ This is intended as a quick reference and showcase. For more complete info, see 
 Note that there is also a [Cheatsheet specific to Markdown Here](./Markdown-Here-Cheatsheet) if that's what you're looking for. You can also check out [more Markdown tools](./Other-Markdown-Tools).
 
 ##### Table of Contents
-[Headers](#headers)
-[Emphasis](#emphasis)
-[Lists](#lists)
-[Task Lists](#task-lists)
-[Links](#links)
-[Images](#images)
-[Code and Syntax Highlighting](#code)
-[Tables](#tables)
-[Blockquotes](#blockquotes)
-[Inline HTML](#html)
-[Horizontal Rule](#hr)
-[Line Breaks](#lines)
-[YouTube Videos](#videos)
-[Anchors](#anchors)
+
+[Headers](#headers)\
+[Emphasis](#emphasis)\
+[Lists](#lists)\
+[Task Lists](#task-lists)\
+[Links](#links)\
+[Images](#images)\
+[Code and Syntax Highlighting](#code)\
+[Tables](#tables)\
+[Blockquotes](#blockquotes)\
+[Inline HTML](#html)\
+[Horizontal Rule](#hr)\
+[Line Breaks](#lines)\
+[YouTube Videos](#videos)\
 [Escape MarkDown](#escape-markdown)
 
 <a name="headers"/>
@@ -436,16 +436,6 @@ Or, in pure Markdown, but losing the image sizing and border:
 Referencing a bug by #bugID in your git commit links it to the slip. For example #1.
 
 <a name="anchors"/>
-
-## Anchors
-
-* linking to an anchor: `[text_to_display](#anchor_name)`
-
-**NB:** ensure there are no spaces between the two fields `[...]NO_SPACE\(..)`
-
-* creating an anchor: `<a name="anchor_name"></a>`
-
-<a name="escape-markdown"
 
 ## Escape Markdown
 
