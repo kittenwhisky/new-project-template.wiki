@@ -454,14 +454,14 @@ you'll need to escape it with `\`:
 
 <code>My name is Jane Doe \( nee Smith \)</code>
 
-If you have a multi-line string with markdown characters, you can escape all
-the lines by enclosing them with ```` ```no-highlight```` and `` ` ``.
+If you have a code block with markdown characters, you can prevent markdown
+by enclosing the code snippet with ```` ```no-highlight```` and `` ` ``.
 
-<pre>```no-highlight
-This is multi-line string
-without any code blocks.
+<code>```no-highlight
+This is a code block with markdown elements <a>myLink</a>
+without markdown.
 ```
-</pre>
+</code>
 
 To include a literal backtick character within a code span, you can use
 multiple backticks as the opening and closing delimiters:
